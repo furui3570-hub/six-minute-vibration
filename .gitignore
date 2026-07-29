@@ -1,0 +1,52 @@
+# Local IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+local.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Dependency and build outputs
+.gradle/
+.kotlin/
+**/build/
+**/bin/
+**/obj/
+node_modules/
+.vinext/
+.wrangler/
+dist/
+publish/
+artifacts/
+TestResults/
+coverage/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runtime_test/
+work-asar-stage/
+
+# Generated deliverables and shortcuts
+*.apk
+*.aab
+*.msi
+*.lnk
+*.zip
+
+# Codex-only scratch folders when present inside a project
+/outputs/
+/work/
